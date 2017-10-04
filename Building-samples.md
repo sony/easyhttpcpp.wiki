@@ -5,7 +5,7 @@ Before you can build the samples, first make sure you have EasyHttp installed.
 ### Installing EasyHttp
 See [Installing EasyHttp](https://github.com/sony/easyhttpcpp/wiki/Installing-EasyHttp)
 
-_Please note that if you haven't installed dependencies inside the default folders searched by CMake, you might have to provide the installation dir path using `CMAKE_PREFIX_PATH`_.
+_Please note that if you haven't installed library inside the default folders searched by CMake, you might have to provide the installation dir path using `CMAKE_PREFIX_PATH`_.
 
 ### Build samples
 Assuming you have already have a local copy of `easyhttpcpp` project cloned.
