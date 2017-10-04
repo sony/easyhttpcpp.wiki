@@ -1,4 +1,5 @@
-### Synchronous GET
+Synchronous GET
+------------------
 HTTP GET a url say, `https://github.com/sony/easyhttpcpp` and in a blocking manner and print the response status, header and the body as a string. In case of large files, avoid using `toString()` method on the response body. Use `getByteStream()` to read data as a stream.
 
 ```
