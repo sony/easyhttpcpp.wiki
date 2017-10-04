@@ -20,6 +20,8 @@ This will build all the samples present inside the [samples](https://github.com/
 
 ### Run sample
 Once built, lets run a given sample, say [SimpleHttpClient](https://github.com/sony/easyhttpcpp/tree/master/samples/SimpleHttpClient).
+
+From the `_build` folder created above,
 ```
 cd bin
 ./easyhttpcpp-samples-SimpleHttpClient https://github.com/sony/easyhttpcpp
