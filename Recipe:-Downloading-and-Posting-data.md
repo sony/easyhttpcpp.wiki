@@ -40,7 +40,7 @@ Synchronous POST a string
 --------------------------------
 HTTP POST a string to a server in a blocking manner and print the response status, header and the body as a string.  
 
-In case of bigger data or files, you can also post data as a stream.
+In case of bigger data or files, it is recommended to post data as a stream.
 ```
 try {
     // create a default http client instance
