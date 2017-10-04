@@ -53,4 +53,4 @@ target_link_libraries(${TARGET}
                       )
 ```
 
-See, [samples/SimpleHttpClient/CMakeLists.txt](TODO) for complete example.
+See, [samples/SimpleHttpClient/CMakeLists.txt](https://github.com/sony/easyhttpcpp/blob/master/samples/SimpleHttpClient/CMakeLists.txt) for complete example.
