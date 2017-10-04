@@ -30,7 +30,7 @@ brew install sqlite3
 ### Build EasyHttp
 Once you have all the dependencies installed, we can proceed to build EasyHttp.
 
-Please note that if you haven't installed dependencies inside the default folders searched by CMake, you might have to provide the installation dir path using `CMAKE_PREFIX_PATH`.
+_Please note that if you haven't installed dependencies inside the default folders searched by CMake, you might have to provide the installation dir path using `CMAKE_PREFIX_PATH`_.
 
 ```
 # clone and build the required EasyHttp version, say 1.0.0
