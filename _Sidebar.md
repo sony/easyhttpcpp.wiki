@@ -8,4 +8,4 @@
 - [Configuring EasyHttp](https://github.com/sony/easyhttpcpp/wiki/Recipe:-Configuring-EasyHttp)
 ### Advanced
 - [Build-options](https://github.com/sony/easyhttpcpp/wiki/Build-options)
-  - [Supported-platforms](https://github.com/sony/easyhttpcpp/wiki/Supported-platforms)
+- [Supported-platforms](https://github.com/sony/easyhttpcpp/wiki/Supported-platforms)
